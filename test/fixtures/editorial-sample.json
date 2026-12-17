@@ -1,0 +1,7 @@
+{
+ "question": {
+  "solution": {
+   "content": "[TOC]\n\n## Video Solution\n\n---\n\n<div>\n    <div class=\"video-container\">\n        <iframe src=\"https://leetcode.com/embed/video/100000001/?from=vimeo.com\" width=\"640\" height=\"360\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>\n    </div>\n</div>\n\n<div>&nbsp;\n</div>\n\n## Solution Article\n\n---\n\n### Approach 1: Check Every Pair\n\nCompare each $$i$$ with every $$j > i$$.\n\n!?!../Documents/0001_sample_slides.json:960,540!?!\n\n**Implementation**\n\n<iframe src=\"https://leetcode.com/playground/SAMPLE01/shared\" frameBorder=\"0\" width=\"100%\" height=\"400\" name=\"SAMPLE01\"></iframe>\n\n* Time complexity: $$O(n^2)$$.\n\n---\n### Approach 2: Fenwick Tree\n\n**Implementation**\n\n<iframe src=\"https://leetcode.com/playground/SAMPLE02/shared\" frameBorder=\"0\" width=\"100%\" height=\"400\" name=\"SAMPLE02\"></iframe>\n  \n\n---\n### Approach 3: Merge Sort\n\n**Implementation**    \n    \n<iframe src=\"https://leetcode.com/playground/SAMPLE03/shared\" frameBorder=\"0\" width=\"100%\" height=\"400\" name=\"SAMPLE03\"></iframe>\n"
+  }
+ }
+}

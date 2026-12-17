@@ -1,0 +1,5 @@
+{
+ "ugcArticleSolutionArticle": {
+  "content": "# Intuition\\nEach element\\'s contribution depends only on how many smaller values came before it.\\n\\n# Approach\\n- Walk left to right.\\n- Count smaller earlier values with a Fenwick tree.\\n\\n# Code\\n```python3\\nclass Solution:\\n    def countPairs(self, nums):\\n        return 0\\n```\\n\\n\\u2B50 Thanks for reading"
+ }
+}

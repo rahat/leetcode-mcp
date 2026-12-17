@@ -1,0 +1,6 @@
+{
+ "question": {
+  "title": "Count Rising Pairs",
+  "content": "<p>Given an integer array <code>nums</code>, return <em>the number of pairs</em> <code>(i, j)</code> where <code>i &lt; j</code> and the <code>j<sup>th</sup></code> element is larger than the <code>i<sup>th</sup></code> one.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> nums = [3,1,2,5]\n<strong>Output:</strong> 4\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> nums = [4,4]\n<strong>Output:</strong> 0\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;=&nbsp;nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>-10<sup>9</sup> &lt;= nums[i] &lt;= 10<sup>9</sup></code></li>\n</ul>\n"
+ }
+}

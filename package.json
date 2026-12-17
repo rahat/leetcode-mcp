@@ -1,0 +1,54 @@
+{
+  "name": "leetcode-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only MCP server for live LeetCode data: problems, tags, daily challenge, solutions, editorials, contests, and (with a premium session) company frequency.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "leetcode",
+    "claude"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rahat/leetcode-mcp.git"
+  },
+  "homepage": "https://github.com/rahat/leetcode-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/rahat/leetcode-mcp/issues"
+  },
+  "type": "module",
+  "bin": {
+    "leetcode-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "!dist/**/*.map"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:live": "cross-env LIVE=1 vitest run test/live",
+    "typecheck": "tsc -p tsconfig.test.json"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "turndown": "^7.2.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/turndown": "^5.0.6",
+    "cross-env": "^10.1.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
